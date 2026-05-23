@@ -1,1 +1,1 @@
-# PhotoMosaicWall by Infabula
+# PhotoMosaicWall
